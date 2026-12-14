@@ -1,5 +1,5 @@
 <h1 align="center">Enes Arda Baydaş</h1>
-<h3 align="center">Working on enterprise-grade AI Security Automations</h3>
+<h3 align="center">IAM & SOC</h3>
 
 <p align="center">
 Istanbul, Türkiye 

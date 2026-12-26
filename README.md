@@ -12,3 +12,5 @@ Istanbul, Türkiye
 </p>
 
 Technical Portfolio & Labs & Updates --> [enesardabaydas.dev](https://enesardabaydas.dev)
+
+**GSB WiFi (KYK) giriş sayfası açılmıyorsa** --> [gsb-wifi-onar](https://github.com/eabboa/gsb-wifi-onar) · [Çözüm sayfası](https://enesardabaydas.dev/Engineering-Projects/GSB-WiFi-Giris-Sayfasi-Acilmiyor)
